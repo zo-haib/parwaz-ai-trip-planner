@@ -1,0 +1,31 @@
+{
+  "sample_trip_request": {
+    "destination_country": "Japan",
+    "city": "Tokyo",
+    "start_date": "2026-11-10",
+    "end_date": "2026-11-15",
+    "travelers": 2,
+    "budget": 3000,
+    "currency": "USD",
+    "group_type": "Couple",
+    "interests": ["Food", "History", "Shopping", "Photography"],
+    "hotel_preference": "Mid-range",
+    "food_preference": "No preference",
+    "transportation_preference": "Public transport",
+    "activity_level": "Moderate",
+    "travel_style": "Mid-range",
+    "preferred_language": "English"
+  },
+  "supported_countries": [
+    "France",
+    "Italy",
+    "Japan",
+    "Thailand",
+    "United Arab Emirates",
+    "Turkey",
+    "Malaysia",
+    "Singapore",
+    "United Kingdom",
+    "United States"
+  ]
+}
